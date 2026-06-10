@@ -7,7 +7,9 @@ test('validate amazon application', async ({ page }) => {
     await page.locator('//button[text()="Submit"]').click()
     await page.waitForTimeout(3000)
 })
-
+test('validate flipkart application', async (page) => {
+    await page.locator('http://flpkart.com')
+})
 //xpath
 
 //id ---------->//input[@id="username"]
