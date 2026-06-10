@@ -5,7 +5,7 @@ test('validate amazon application', async ({ page }) => {
     await page.locator('//input[@id="username"]').fill('Manianbu5700')
     await page.locator('//input[@id="password"]').fill('Hypertext@123')
     await page.locator('//button[text()="Submit"]').click()
-    // await page.waitForTimeout(3000)
+    await page.waitForTimeout(3000)
 })
 
 //xpath
