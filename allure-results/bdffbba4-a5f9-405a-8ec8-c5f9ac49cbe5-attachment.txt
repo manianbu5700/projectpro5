@@ -1,0 +1,3 @@
+SimpleAlert : I am an alert box!
+SimpleAlert : Press a Button !
+SimpleAlert : Please enter your name
